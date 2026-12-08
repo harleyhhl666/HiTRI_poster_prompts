@@ -1,4 +1,4 @@
-# poster_prompts_3000
+# HiTRI_poster_prompts
 
 面向 **富文字 AIGC 图像生成与检测/篡改研究** 的提示词数据集，覆盖宣传海报、食品标签和保健品说明类图像。
 共 **4002 条**提示词，可以直接交给 GPT Image 2 / GPT Image 2.5 等文生图模型生成图像：
