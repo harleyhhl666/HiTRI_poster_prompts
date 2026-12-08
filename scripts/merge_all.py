@@ -1,10 +1,10 @@
-"""Merge the Chinese (final/poster_prompts_3000.jsonl) and English (en/final/poster_prompts_en_1002.jsonl) parts into
-merged/poster_prompts_all_4002.jsonl/.csv with one unified schema.  Usage (repo root): python en/src/merge_all.py"""
+"""Merge the Chinese (zh/final/poster_prompts_3000.jsonl) and English (en/final/poster_prompts_en_1002.jsonl) parts into
+merged/poster_prompts_all_4002.jsonl/.csv with one unified schema.  Usage (repo root): python scripts/merge_all.py"""
 import csv
 import json
 import os
 
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 KEY = {"食品标签": "food_label", "商业广告": "commercial_ad", "保健品说明": "supplement", "活动宣传": "event", "公益海报": "public_service",
        "Food label": "food_label", "Commercial ad": "commercial_ad", "Supplement": "supplement", "Event": "event",
        "Public-service poster": "public_service"}
@@ -20,7 +20,7 @@ def load(p):
 
 
 def main():
-    zh = load(os.path.join(ROOT, "final", "poster_prompts_3000.jsonl"))
+    zh = load(os.path.join(ROOT, "zh", "final", "poster_prompts_3000.jsonl"))
     en = load(os.path.join(ROOT, "en", "final", "poster_prompts_en_1002.jsonl"))
     out = []
     for r in zh:
